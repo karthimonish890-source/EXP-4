@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |kishore M | **Reg. No.:** |26018369 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |3/12/2026 | **Batch / Section:** |19EE305-260DJ121 |
 
 ---
 
@@ -53,27 +53,21 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Half wave rectifier without filter
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
-
-**Figure 1:** Half wave rectifier without filter
+<img width="473" height="200" alt="Screenshot 2026-12-03 222523" src="https://github.com/user-attachments/assets/30ecb934-21ae-4839-bcca-3242626a3dd4" />
 
 ### Half wave rectifier with filter
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
-
-**Figure 2:** Half wave rectifier with filter
+<img width="487" height="236" alt="Screenshot 2026-12-03 222554" src="https://github.com/user-attachments/assets/80c62937-2feb-476a-890a-5a7e428bd1a9" />
+<img width="576" height="191" alt="Screenshot 2026-12-03 223629" src="https://github.com/user-attachments/assets/15330b55-933a-474a-a80b-e101051439a7" />
 
 ### Full wave bridge rectifier without filter
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
-
-**Figure 3:** Full wave bridge rectifier without filter
+<img width="467" height="210" alt="Screenshot 2026-12-03 222611" src="https://github.com/user-attachments/assets/642a4994-7d91-4caa-9584-db8c76f3faec" />
 
 ### Full wave bridge rectifier with filter
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
-
-**Figure 4:** Full wave bridge rectifier with filter
+<img width="450" height="225" alt="Screenshot 2026-12-03 222637" src="https://github.com/user-attachments/assets/7ec2cb69-5f09-49f7-b17f-5d21451d33f4" />
+<img width="517" height="205" alt="Screenshot 2026-12-03 223643" src="https://github.com/user-attachments/assets/fe02e6eb-7cd2-4d9f-a350-ddfcce27226a" />
 
 ## SIMULATION AND WAVEFORMS USING PROTEUS
 
@@ -81,27 +75,26 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Half wave rectifier without filter – waveform
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
+<img width="953" height="560" alt="Screenshot 2025-12-25 193836" src="https://github.com/user-attachments/assets/f31fdc64-5644-4e62-ad2e-4672628f54ea" />
 
-**Figure 5:** Proteus waveform – half wave rectifier without filter
+<img width="959" height="560" alt="Screenshot 2025-12-25 201029" src="https://github.com/user-attachments/assets/6e76ad28-4f05-4b62-9490-2f581d1fe755" />
 
 ### Half wave rectifier with filter – waveform
 
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
-
-**Figure 6:** Proteus waveform – half wave rectifier with filter
+<img width="1055" height="687" alt="image" src="https://github.com/user-attachments/assets/fa196b27-9e92-4fbd-bf16-2a24932d5156" />
+<img width="758" height="398" alt="image" src="https://github.com/user-attachments/assets/de111d1f-c232-4383-b263-ef309364a63e" />
 
 ### Full wave bridge rectifier without filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
+<img width="957" height="558" alt="Screenshot 2025-12-25 201332" src="https://github.com/user-attachments/assets/24839701-4b86-4a91-b44f-f95977689e68" />
 
-**Figure 7:** Proteus waveform – full wave bridge rectifier without filter
+
+<img width="955" height="557" alt="Screenshot 2025-12-25 195848" src="https://github.com/user-attachments/assets/80fd57ed-bccf-4740-8f48-40da665fa97a" />
 
 ### Full wave bridge rectifier with filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
+<img width="1906" height="960" alt="Screenshot 2026-11-25 160650" src="https://github.com/user-attachments/assets/2e921378-e9a5-42b6-b2b6-b30fe1c12cd2" />
 
-**Figure 8:** Proteus waveform – full wave bridge rectifier with filter
 
 ## FORMULAE
 
